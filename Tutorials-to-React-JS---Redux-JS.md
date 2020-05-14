@@ -1,8 +1,8 @@
-# Getting Started With React JS + Redux JS
 To contribute to ClassTranscribe's Front-End, it is important to acquaint yourself with [React JS](https://reactjs.org/) and [Redux JS](https://react-redux.js.org/). Here are some useful tutorials that can help you get started.
-1. [React JS](#core-react-documentations)
-2. [Redux JS](#redux-js-tutorials)
+1. [React JS](#getting-started-with-react-js)
+2. [Redux JS](#getting-started-with-redux-js)
 
+# Getting Started With React JS
 ## Core React Documentations
 Before you start, please go through the [main concepts](https://reactjs.org/docs/hello-world.html) of React. This could give you some ideas on how React works.
 
@@ -29,6 +29,7 @@ If you want to have a glance at the React code of ClassTranscribe, please check 
 - [src/screens/Instructor](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/Instructor) - The page used for instructors to managing their courses.
 - [src/screens/MediaSettings](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/MediaSettings) - the page used for instructors/staffs to managing medias.
 
+# Getting Started With Redux JS
 ## Redux JS Tutorials
 It is not necessary to read all the documentation of [React-Redux](https://react-redux.js.org/). You can be quickly on board by going through this YouTube tutorial [React Redux Tutorial](https://www.youtube.com/playlist?list=PLC3y8-rFHvwheJHvseC3I0HuYI2f46oAK). It will give you a brief and clear about what is Redux and how to use it in a React App.
 
