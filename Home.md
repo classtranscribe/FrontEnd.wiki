@@ -1,5 +1,5 @@
 # ClassTranscribe
-[ClassTranscribe](https://classtranscribe.illinois.edu), aka "Netflix for learning" -  is a new education video-based application developed at University of Illinois, with features that are focused on i) Improving learning outcomes for university students and ii) Providing equitable access and support for non-native speaking students and students with disabilities (including motor, cognitive, vision and hearing).
+[ClassTranscribe](https://classtranscribe.illinois.edu), aka "Netflix for learning" -  is a new education video-based application developed at University of Illinois, with features that are focused on i) Improving learning outcomes for university students and ii) Providing equitable access and support for non-native speaking students and students with disabilities (including motor, cognitive, vision, and hearing).
 
 The front-end of ClassTranscribe is built using [React](https://reactjs.org/) + [Redux](https://react-redux.js.org/) frame. Here is a brief instruction about how to contribute to the front-end.
 
@@ -14,6 +14,7 @@ The front-end of ClassTranscribe is built using [React](https://reactjs.org/) + 
 ### Accessibility
 - [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/)
 ### UI Components
+- [React Router](https://reacttraining.com/react-router/) - React Router is a collection of navigational components that compose declaratively with your application.
 - [Semantic UI React](https://react.semantic-ui.com/)
 - [Material-UI](https://material-ui.com/)
 - [React Bootstrap](https://react-bootstrap.github.io/)
@@ -30,4 +31,5 @@ The front-end of ClassTranscribe is built using [React](https://reactjs.org/) + 
 - [Showdown](https://github.com/showdownjs/showdown) - A Javascript Markdown to HTML converter that can be used client side or server side.
 - [uuid](https://www.npmjs.com/package/uuid) - A Cryptographically-strong random ID Generator
 - [react-ace](https://github.com/securingsincity/react-ace) - [Ace](https://ace.c9.io/) is an embeddable code editor written in JavaScript.
+- [react-device-detect](https://www.npmjs.com/package/react-device-detect) - Detect device, and render view according to the detected device type.
 
