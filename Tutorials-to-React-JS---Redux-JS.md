@@ -1,7 +1,7 @@
 # Getting Started With React JS + Redux JS
 To contribute to ClassTranscribe's Front-End, it is important to acquaint yourself with [React JS](https://reactjs.org/) and [Redux JS](https://react-redux.js.org/). Here are some useful tutorials that can help you get started.
-1. [React JS](#)
-2. [Redux JS]()
+1. [React JS](#core-react-documentations)
+2. [Redux JS](#redux-js-tutorials)
 
 ## Core React Documentations
 Before you start, please go through the [main concepts](https://reactjs.org/docs/hello-world.html) of React. This could give you some ideas on how React works.
