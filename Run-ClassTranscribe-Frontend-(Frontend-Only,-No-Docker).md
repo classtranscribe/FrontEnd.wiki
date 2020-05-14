@@ -21,4 +21,4 @@ $ yarn start
 ```
 ## Next steps
 
-For more details about the existing frontend structure and components, see [src/README.md](https://github.com/classtranscribe/FrontEnd/wiki/Front-End-Structure)
+For more details about the existing frontend structure and components, see [Front-End Structure](https://github.com/classtranscribe/FrontEnd/wiki/Front-End-Structure)
