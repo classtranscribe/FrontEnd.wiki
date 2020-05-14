@@ -9,6 +9,7 @@ The front-end of ClassTranscribe is built using [React](https://reactjs.org/) + 
 - [Run ClassTranscribe on Your Machine](https://github.com/classtranscribe/FrontEnd/wiki/Run-ClassTranscribe-on-Your-Machine-(Front-End-Only)) (Front-End Only, No Docker)
 - [Run ClassTranscribe With Docker](https://github.com/classtranscribe/Deployment/blob/master/README.md) (Full Stack Development)
 - [Front-End File Structure](https://github.com/classtranscribe/FrontEnd/blob/master/src/README.md)
+- [Contributing to ClassTranscribe](https://github.com/classtranscribe/FrontEnd/wiki/Contributing-Guidelines)
 
 ## Useful Node.JS Packages
 #### UI Components
