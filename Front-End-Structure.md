@@ -6,13 +6,13 @@ Here is a brief introduction of the current ClassTranscribe front-end structure.
 - [Redux](https://github.com/classtranscribe/FrontEnd/tree/master/src/redux) - Redux states, selectors, and dispatch functions are defined here
 - [Azure Application Insights](https://github.com/classtranscribe/FrontEnd/tree/master/src/azure-app-insights) - Configurations for Azure Application Insights
 - [Screens](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens) - The major web page screens
+
+    Each screen usually has a `/Components` directory containing all the React components used by this screen, and a `/Utils` directory containing the controllers to these components.
   - [Admin](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/Admin) - Screens for admins
   - [Instructor](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/Instructor) - Screens for instructors
   - [MediaSettings](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/MediaSettings) - Settings for videos
   - [OfferingViewing](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/OfferingViewing) - The homepage
   - [Watch](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/Watch) - Screen for watching videos
-
-    Each screen usually has a `/Components` directory containing all the React components used by this screen, and a `/Utils` directory containing the controllers to these components.
 
 - [utils](https://github.com/classtranscribe/FrontEnd/tree/master/src/utils)
   - [links](https://github.com/classtranscribe/FrontEnd/tree/master/src/utils/links.js) - Pathes to different screens and window's location handlers.
