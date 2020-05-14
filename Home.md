@@ -1,5 +1,5 @@
 # ClassTranscribe
-[ClassTranscribe](https://classtranscribe.illinois.edu), aka "Netflix for learning" -  is a new education video-based application developed at University of Illinois, with features that are focused on i) Improving learning outcomes for university students and ii) Providing equitable access and support for non-native speaking students and students with disabilities (including motor, cognitive, vision, and hearing).
+> [ClassTranscribe](https://classtranscribe.illinois.edu), aka "Netflix for learning" -  is a new education video-based application developed at University of Illinois, with features that are focused on i) Improving learning outcomes for university students and ii) Providing equitable access and support for non-native speaking students and students with disabilities (including motor, cognitive, vision, and hearing).
 
 The front-end of ClassTranscribe is built using [React](https://reactjs.org/) + [Redux](https://react-redux.js.org/) frame. Here is a brief instruction about how to contribute to the front-end.
 
