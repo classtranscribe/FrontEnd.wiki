@@ -14,4 +14,4 @@ Contributions are welcome, whether new core features, effects, bug fixes or exam
 - Provide nice comments to your functions.
 - Use 4-space indentation for pure Javascript functions (you can use 2-space indentation for your React JS Components file).
 - Use sass/scss file for styling your components.
-- Follow the [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/) to make your web components more accessible.
+- Follow the [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/) to label/mark your tags, making your web components more accessible.
