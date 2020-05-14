@@ -1,5 +1,7 @@
 Contributions are welcome, whether new core features, effects, bug fixes or examples. Please follow these guidelines.
 
+> Note: If you are new to Git, the [git-scm](https://git-scm.com/doc) website is a good place to start with a popular online [book](https://git-scm.com/book/en/v2), Getting Started [videos](https://git-scm.com/video/what-is-git) and [cheat sheets](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf). The VS Code documentation assumes you are already familiar with Git.
+
 ## Workflow
 - All contributions should be based on the latest `master` branch. Submit your pull request to `master` and request an admin for reviewing.
 - Create a separate branch for each patch or feature.
