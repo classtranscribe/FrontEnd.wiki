@@ -6,7 +6,7 @@ The front-end of ClassTranscribe is built using [React](https://reactjs.org/) + 
 ## Getting Started
 - [Tutorials to React JS + Redux JS](https://github.com/classtranscribe/FrontEnd/wiki/Tutorials-to-React-JS--and-Redux-JS)
 - [Run ClassTranscribe Front-End](https://github.com/classtranscribe/FrontEnd/wiki/Run-ClassTranscribe-Frontend-(Frontend-Only,-No-Docker)) (Front-End Only, No Docker)
-- [Run ClassTranscribe With Docker](https://github.com/classtranscribe/Deployment/blob/master/README.md) (Full Stack Development)
+- [Run Full-Stack ClassTranscribe](https://github.com/classtranscribe/Deployment/blob/master/README.md) (With Docker)
 - [Front-End File Structure](https://github.com/classtranscribe/FrontEnd/blob/master/src/README.md)
 - [Contributing to ClassTranscribe](https://github.com/classtranscribe/FrontEnd/wiki/Contributing-Guidelines)
 
