@@ -9,7 +9,7 @@ Contributions are welcome, whether new core features, effects, bug fixes or exam
 - Any copied assets (e.g. images, shaders or code) should have the appropriate license and credit allowing for their use in this repository.
 - When refactoring existing code, make sure all relevant examples still work or are updated to work.
 
-## Code Style
+## Coding Style
 - Follow this code style guideline, [airbnb/javascript](https://github.com/airbnb/javascript), to write your Javascript code. Make sure your code is clean and readable.
 - Provide nice comments to your functions.
 - Use 4-space indentation for pure Javascript functions (you can use 2-space indentation for your React JS Components file).
