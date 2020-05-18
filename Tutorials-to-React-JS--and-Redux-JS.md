@@ -31,7 +31,7 @@ If you want to have a glance at the React code of ClassTranscribe, please check 
 
 ## Getting Started With Redux JS
 ### Redux JS Tutorials
-It is not necessary to read all the documentation of [React-Redux](https://react-redux.js.org/). You can be quickly on board by going through this YouTube tutorial [React Redux Tutorial](https://www.youtube.com/playlist?list=PLC3y8-rFHvwheJHvseC3I0HuYI2f46oAK). It will give you a brief and clear about what is Redux and how to use it in a React App.
+It is not necessary to read all the documentation of [React-Redux](https://react-redux.js.org/). You can be quickly on board by going through this YouTube tutorial [React Redux Tutorial](https://www.youtube.com/playlist?list=PLC3y8-rFHvwheJHvseC3I0HuYI2f46oAK). It will provide you a brief concept about what is Redux and how to use it in a React App.
 
 ### Codes in ClassTranscribe
-Also, to know how we are using Redux in ClassTranscribe, please check out the directory [src/redux](https://github.com/classtranscribe/FrontEnd/tree/master/src/redux)
+Also, to know how we are using Redux in ClassTranscribe, please check out this directory [src/redux](https://github.com/classtranscribe/FrontEnd/tree/master/src/redux)
