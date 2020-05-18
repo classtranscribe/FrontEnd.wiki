@@ -5,10 +5,9 @@ Contributions are welcome, whether new core features, effects, bug fixes or exam
 ## Workflow
 - All contributions should be based on the latest `staging` branch. You must submit your pull request to `staging` branch and request an admin for reviewing.
 - Create a separate branch/clone the latest staging for each patch or feature.
-- If you are working an issue, go to the issue's page and assign the issue to yourself. Mention the issue you are working on in your pull request.
+- If you are working on a GitHub issue, go to the issue's page and assign the issue to yourself. Reference the issue you are working on (#<issue-number>) in your pull request.
 - Any copied assets (e.g. images, shaders or code) should have the appropriate license and credit allowing for their use in this repository.
 - When refactoring existing code, make sure all relevant examples still work or are updated to work.
-- If a patch is relevant to a GitHub issue, please reference the issue number with a hash in the commit message.
 
 ## Code Style
 - Follow this code style guideline, [airbnb/javascript](https://github.com/airbnb/javascript), to write your Javascript code. Make sure your code is clean and readable.
