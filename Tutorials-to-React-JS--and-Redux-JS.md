@@ -24,7 +24,7 @@ The Function Component is [much easier to read and test](https://medium.com/@Zwe
 There is a great React JS tutorial on YouTube, [ReactJS Tutorial for Beginners](https://www.youtube.com/playlist?list=PLC3y8-rFHvwgg3vaYJgHGnModB54rxOk3). This first 43 videos in this playlist will give you a concept about the basic usage of React. Starting at the [44th video](https://www.youtube.com/watch?v=cF2lQ_gZeA8&list=PLC3y8-rFHvwgg3vaYJgHGnModB54rxOk3&index=45&t=0s), it begins to talk about using React Hooks in Function Components (which has been used a lot in this front-end).
 
 ### Codes in ClassTranscribe
-If you want to have a glance at the React code of ClassTranscribe, please check out these screens (these pages are relatively new, i.e. having a higher quality):
+If you want to have a glance at the React code of ClassTranscribe, please check out the following ones (these pages are relatively new, i.e. having a higher quality):
 - [src/screens/Watch](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/Watch) - The video watch page.
 - [src/screens/Instructor](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/Instructor) - The page used for instructors to managing their courses.
 - [src/screens/MediaSettings](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/MediaSettings) - the page used for instructors/staffs to managing medias.
