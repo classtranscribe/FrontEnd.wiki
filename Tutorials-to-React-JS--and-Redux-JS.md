@@ -4,7 +4,7 @@ To contribute to ClassTranscribe's Front-End, it is important to acquaint yourse
 
 ## Getting Started With React JS
 ### Core React Documentations
-Before you start, please go through the [main concepts](https://reactjs.org/docs/hello-world.html) of React. This could give you some ideas on how React works.
+Before you start, please go through the [main concepts](https://reactjs.org/docs/hello-world.html) of React.
 
 Here is a list of noteworthy sections in the Docs:
 - [Components and Props](https://reactjs.org/docs/components-and-props.html)
