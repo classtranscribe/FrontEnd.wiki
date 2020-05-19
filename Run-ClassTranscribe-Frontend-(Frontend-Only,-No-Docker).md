@@ -8,6 +8,7 @@ If you only want to work on the Frontend and have a low powered laptop (or don't
 - [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) - GitLens supercharges the Git capabilities built into Visual Studio Code.
 
 ## Installation
+Please go through each of the following steps to setup the front-end locally.
 
 1. Install [Node JS](https://nodejs.org/en/).
 2. Install [yarn](https://classic.yarnpkg.com/en/docs/install/).
