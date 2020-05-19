@@ -35,3 +35,8 @@ It is not necessary to read all the documentation of [React-Redux](https://react
 
 ### Codes in ClassTranscribe
 Also, to know how we are using Redux in ClassTranscribe, please check out this directory [src/redux](https://github.com/classtranscribe/FrontEnd/tree/master/src/redux)
+
+## Next Steps
+Please choose one of the following wikis to set up the Front-End on your machine.
+- [Run ClassTranscribe Front-End](https://github.com/classtranscribe/FrontEnd/wiki/Run-ClassTranscribe-Frontend-(Frontend-Only,-No-Docker)) (Front-End Only, No Docker)
+- [Run Full-Stack ClassTranscribe](https://github.com/classtranscribe/Deployment/blob/master/README.md) (With Docker)
