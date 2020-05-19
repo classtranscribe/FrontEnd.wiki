@@ -23,3 +23,6 @@ Here is a brief introduction of the current ClassTranscribe front-end structure.
   - [prompt](https://github.com/classtranscribe/FrontEnd/tree/master/src/utils/prompt) - Prompt component creator and controller
   - [user-preference](https://github.com/classtranscribe/FrontEnd/tree/master/src/utils/user-preference) - Contollers for user preference and localStorage
   - [epub-gen](https://github.com/classtranscribe/FrontEnd/tree/master/src/utils/epub-gen) - A ePub file generator for ClassTranscribe
+
+## Next Steps
+Please follow this [Contributing Guidelines](https://github.com/classtranscribe/FrontEnd/wiki/Contributing-Guidelines) to contribute the Front-End.
