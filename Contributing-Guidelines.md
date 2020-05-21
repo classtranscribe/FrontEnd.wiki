@@ -8,6 +8,7 @@ All contributions should be based on the latest `staging` branch. You must submi
 - Please run `yarn install` each time when pulling/forking from `staging` branch.
 - The frontend uses the pre-commit hooks to check the linting errors. Please use `yarn lint:fix` each time before submit your commit.
 - If you are working on a GitHub issue, go to the issue's page and assign the issue to yourself. Reference the issue you are working on ('#' + issue number) in your pull request.
+- (Optional) To make your commits clearer, you can follow the [Angular Git Commit Guidelines](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#-commit-message-guidelines) format.
 - Any copied assets (e.g. images, shaders or code) should have the appropriate license and credit allowing for their use in this repository.
 - When refactoring existing code, make sure all relevant examples still work or are updated to work.
 
