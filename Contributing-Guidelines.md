@@ -4,14 +4,15 @@ Contributions are welcome, whether new core features, effects, bug fixes or exam
 
 ## Workflow
 - All contributions should be based on the latest `staging` branch. You must submit your pull request to `staging` branch and request an admin for reviewing.
-- Create a separate branch/clone the latest staging for each patch or feature.
+- Create a separate branch/clone the latest `staging` for each patch or feature.
 - If you are working on a GitHub issue, go to the issue's page and assign the issue to yourself. Reference the issue you are working on ('#' + issue number) in your pull request.
+- The frontend uses pre-commit lint check. Please use `yarn lint:fix` each time before submit your commit. 
 - Any copied assets (e.g. images, shaders or code) should have the appropriate license and credit allowing for their use in this repository.
 - When refactoring existing code, make sure all relevant examples still work or are updated to work.
 
 ## Coding Style
 - Follow this code style guideline, [airbnb/javascript](https://github.com/airbnb/javascript), to write your Javascript code. Make sure your code is clean and readable.
 - Provide nice comments to your functions.
-- Use 4-space indentation for pure Javascript functions (you can use 2-space indentation for your React JS Components file).
+- Use `yarn lint` or `yarn lint:fix` to check your styles.
 - Use sass/scss file for styling your components.
 - Follow the [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/) to label/mark your tags, making your web components more accessible.
