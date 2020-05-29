@@ -25,9 +25,13 @@ There is a great React JS tutorial on YouTube, [ReactJS Tutorial for Beginners](
 
 ### Codes in ClassTranscribe
 If you want to have a glance at the React code of ClassTranscribe, please check out the following ones (these pages are relatively new, i.e. having a higher quality):
+##### Simple Ones (Recommended)
+- [src/screens/History](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/History) - Histories browsing page.
+- [src/screens/Search](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/Search) - Search courses page.
+##### Complex Ones
+- [src/screens/MediaSettings](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/MediaSettings) - the page used for instructors/staffs to manage medias.
 - [src/screens/Watch](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/Watch) - The video watch page.
 - [src/screens/Instructor](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/Instructor) - The page used for instructors to manage their courses.
-- [src/screens/MediaSettings](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/MediaSettings) - the page used for instructors/staffs to manage medias.
 
 ## Getting Started With Redux JS
 ### Redux JS Tutorials
