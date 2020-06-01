@@ -3,6 +3,7 @@ Here is a brief introduction of the current ClassTranscribe front-end structure.
 ## Structure
 - [App.js](https://github.com/classtranscribe/FrontEnd/tree/master/src/App.js) - Major routes are declared here
 - [General Components](https://github.com/classtranscribe/FrontEnd/tree/master/src/components) - General React Components are defined
+- Layout Components - src/layouts - The components for building a page
 - [Redux](https://github.com/classtranscribe/FrontEnd/tree/master/src/redux) - Redux states, selectors, and dispatch functions are defined here
 - [Azure Application Insights](https://github.com/classtranscribe/FrontEnd/tree/master/src/azure-app-insights) - Configurations for Azure Application Insights
 - [Screens](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens) - The major web page screens
