@@ -28,6 +28,7 @@ If you want to have a glance at the React code of ClassTranscribe, please check 
 ##### Simple Ones (Recommended)
 - [src/screens/History](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/History) - Histories browsing page.
 - [src/screens/Search](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/Search) - Search courses page.
+- [src/screens/Course](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/Course) - The course detail page.
 ##### Complex Ones
 - [src/screens/MediaSettings](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/MediaSettings) - the page used for instructors/staffs to manage medias.
 - [src/screens/Watch](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/Watch) - The video watch page.
