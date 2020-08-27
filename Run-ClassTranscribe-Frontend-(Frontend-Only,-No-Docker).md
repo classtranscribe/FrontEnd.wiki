@@ -1,7 +1,7 @@
 If you only want to work on the Frontend and have a low powered laptop (or don't want to use Docker), you can develop the frontend website just using Node.js and yarn.
 
 ## Coding Environment
-[Visual Studio Code](https://code.visualstudio.com/) is highly recommended for beginners to write Javascript and execute git commands. ([Working with JavaScript](https://code.visualstudio.com/docs/nodejs/working-with-javascript), [Working with Git](https://code.visualstudio.com/docs/editor/versioncontrol#_git-support)) After downloading the VS Code, go to the Extension Tab on the sidebar. You can install many useful extensions for Javascript and React JS:
+[Visual Studio Code](https://code.visualstudio.com/) is highly recommended for beginners to write Javascript and execute git commands. ([Working with JavaScript](https://code.visualstudio.com/docs/nodejs/working-with-javascript), [Working with Git](https://code.visualstudio.com/docs/editor/versioncontrol#_git-support)) After downloading the VS Code, go to the Extension Tab on the sidebar. You can install many useful extensions for frontend development:
 - [Docker](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker) - The Docker extension makes it easy to build, manage and deploy containerized applications from Visual Studio Code.
 - [React/Redux/GraphQL/React-Native snippets](https://marketplace.visualstudio.com/items?itemName=dsznajder.es7-react-js-snippets) - This extension provides you JavaScript and React/Redux snippets in ES7 with Babel plugin features for VS Code.
 - [HTML Snippets](https://marketplace.visualstudio.com/items?itemName=abusaidm.html-snippets) - This extension adds rich language support for the HTML Markup to VS Code.
