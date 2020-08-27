@@ -17,7 +17,7 @@ Please go through each of the following steps to setup the front-end locally.
 ```
 $ git clone https://github.com/classtranscribe/FrontEnd.git && cd FrontEnd
 ```
-4. In the root directory, add a `.env` file (This file should be obtained from an admin).
+4. In the `public/`, create a `config.js` file (**This file should be obtained from an admin**).
 
 5. Use yarn to install Node.js dependencies.
 ```
