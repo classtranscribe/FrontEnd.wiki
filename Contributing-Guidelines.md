@@ -4,7 +4,8 @@ Contributions are welcome, whether new core features, effects, bug fixes or exam
 
 ## Workflow
 All contributions should be based on the latest `staging` branch. **You must submit your pull request to `staging` branch and request an admin for reviewing**.
-- Create a separate branch/fork the latest `staging` for each patch or feature.
+- Pick an issue from [FrontEnd/issues](https://github.com/classtranscribe/FrontEnd/issues), and assign that issue to yourself.
+- Create a separate branch **from the latest `staging`** for your picked issue, or fork the staging branch to your repos.
 - **Regularly pull from the `staging` branch** to get the latest version of frontend. and please run `yarn install` each time when pulling from `staging` branch.
 - The frontend uses the **pre-commit hooks** to check the linting errors. Please use `yarn lint:fix` each time before submit your commit.
 - If you are working on a GitHub issue, go to the issue's page and assign the issue to yourself. Reference the issue you are working on ('#' + issue number) in your pull request.
