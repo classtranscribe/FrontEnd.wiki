@@ -3,14 +3,13 @@ Contributions are welcome, whether new core features, effects, bug fixes or exam
 > Note: If you are new to Git, the [git-scm](https://git-scm.com/doc) website is a good place to start with a popular online [book](https://git-scm.com/book/en/v2), Getting Started [videos](https://git-scm.com/video/what-is-git) and [cheat sheets](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf). The following guidelines assume you are already familiar with Git.
 
 ## Workflow
-All contributions should be based on the latest `staging` branch. You must submit your pull request to `staging` branch and request an admin for reviewing.
-- Create a separate branch/clone the latest `staging` for each patch or feature.
-- Please run `yarn install` each time when pulling/forking from `staging` branch.
-- The frontend uses the pre-commit hooks to check the linting errors. Please use `yarn lint:fix` each time before submit your commit.
+All contributions should be based on the latest `staging` branch. **You must submit your pull request to `staging` branch and request an admin for reviewing**.
+- Create a separate branch/fork the latest `staging` for each patch or feature.
+- **Regularly pull from the `staging` branch** to get the latest version of frontend. and please run `yarn install` each time when pulling from `staging` branch.
+- The frontend uses the **pre-commit hooks** to check the linting errors. Please use `yarn lint:fix` each time before submit your commit.
 - If you are working on a GitHub issue, go to the issue's page and assign the issue to yourself. Reference the issue you are working on ('#' + issue number) in your pull request.
 - (Optional) To make your commits clearer, you can follow the [Angular Git Commit Guidelines](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#-commit-message-guidelines) format.
 - Any copied assets (e.g. images, shaders or code) should have the appropriate license and credit allowing for their use in this repository.
-- When refactoring existing code, make sure all relevant examples still work or are updated to work.
 
 ### Commands
 > This list might not be updated, you should run yarn run to see all scripts.
