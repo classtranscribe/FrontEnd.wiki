@@ -8,7 +8,7 @@ Here is a brief introduction of the current ClassTranscribe front-end structure.
 - [Azure Application Insights](https://github.com/classtranscribe/FrontEnd/tree/master/src/azure-app-insights) - Configurations for Azure Application Insights
 - [Screens](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens) - The major web page screens
 
-    Each screen usually has a `/Components` directory containing all the React components used by this screen, and a `/Utils` directory containing the controllers to these components.
+    Each screen usually has a `/components` directory containing all the React components used by this screen, and a `/controllers` directory containing scripts and controllers for this screen.
   - [Admin](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/Admin) - Screens for admins
   - [Instructor](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/Instructor) - Screens for instructors
   - [MediaSettings](https://github.com/classtranscribe/FrontEnd/tree/master/src/screens/MediaSettings) - Settings for videos
