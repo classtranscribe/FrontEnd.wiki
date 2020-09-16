@@ -8,7 +8,8 @@ All contributions should be based on the latest `staging` branch. **You must sub
 - Create a separate branch **from the latest `staging`** for your picked issue, or fork the staging branch to your repos.
 - **Regularly pull from the `staging` branch** to get the latest version of frontend. and please run `yarn install` each time when pulling from `staging` branch.
 - The frontend uses the **pre-commit hooks** to check the linting errors. Please use `yarn lint:fix` each time before submit your commit.
-- If you are working on a GitHub issue, go to the issue's page and assign the issue to yourself. Reference the issue you are working on ('#' + issue number) in your pull request.
+- In your pull request description, **use one of [GitHub's PR keywords](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword)** to connect your PR with its corresponding issue.
+    - For example, if your PR fixes issue #23, include the phrase "Fixes #23" anywhere in your PR description. Then when your PR gets merged, GitHub will automatically close issue #23.
 - (Optional) To make your commits clearer, you can follow the [Angular Git Commit Guidelines](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#-commit-message-guidelines) format.
 - Any copied assets (e.g. images, shaders or code) should have the appropriate license and credit allowing for their use in this repository.
 
