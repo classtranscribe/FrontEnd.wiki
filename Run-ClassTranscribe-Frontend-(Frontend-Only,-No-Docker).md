@@ -17,7 +17,9 @@ Please go through each of the following steps to set up the front-end locally.
 ```
 $ git clone https://github.com/classtranscribe/FrontEnd.git && cd FrontEnd
 ```
-4. In the `public/`, create a `config.js` file (**This file should be obtained from an admin**).
+4. In the `public/`, create a `config.js` file 
+(**This file should be obtained from an admin**). You can get an example one from here
+https://classtranscribe.illinois.edu/config.js
 
 5. Use yarn to install Node.js dependencies.
 ```
