@@ -17,15 +17,20 @@ Please go through each of the following steps to set up the front-end locally.
 ```
 $ git clone https://github.com/classtranscribe/FrontEnd.git && cd FrontEnd
 ```
-4. In the `public/`, create a `config.js` file 
-(**This file should be obtained from an admin**). You can get an example one from here
-https://classtranscribe.illinois.edu/config.js
-
-5. Use yarn to install Node.js dependencies.
+4. Use yarn to install Node.js dependencies.
 ```
 $ yarn install
 ```
-6. Run the app at [localhost:3000](http://localhost:3000)
+5. In the `public/`, create a `config.js` file 
+(**This file should be obtained from an admin**). You can get an example one from here
+https://classtranscribe.illinois.edu/config.js
+<br/>[Update] config.js from dev server is automatically downloaded when `yarn install` is run
+
+6. Change the backend address (Optional). Type `yarn backend -h` for help.
+```
+$ yarn backend --dev
+```
+7. Run the app at [localhost:3000](http://localhost:3000)
 ```
 $ yarn start
 ```
