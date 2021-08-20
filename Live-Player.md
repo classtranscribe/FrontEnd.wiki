@@ -1,5 +1,13 @@
 With the initial goal of creating a live accessible player for the University of Illinois Board of Trustees meetings, a student group (Ahmed, Harsh, Peter Summer 21) created a `hls.js` based live player. The documentation here isn't the most extensive, but it can be a good starting point for continuing work here. If you do make new contributions on the project, make sure to update this page to keep things up to date.
 
+## Accessing the Page
+
+To try out the live player, go to the `\liveplayer` route and set the `videoSrc` argument to the `m3u8` file. For example:
+
+```
+https://classtranscribe-dev.ncsa.illinois.edu/liveplayer?videosrc=https://cbsn-us-cedexis.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+```
+
 ## Video Source
 
 ### `m3u8` file format
@@ -47,6 +55,19 @@ Newsmax News - [https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8]
 OTTVerse [m3u8 examples](https://ottverse.com/free-hls-m3u8-test-urls/) - these are mostly non-live but have some good sources to test around from
 
 Feel free to add more here.
+
+## Code Structure
+
+It's has a common base with the CT Project, so having a better understanding of how CT works will be help here as well. Particularly understanding the way React Hooks, Redux, Redux Saga, and DvaJS work with the project. That said, a lot of the code is different and in some places there is boolean logic based on if the live player is present using `isLive` in the `media` prop.
+
+### Entry Point
+
+The entire component is called `LiveHLSPlayer` and is set up as a route in `App.js` where it's mounted. That component is defined in a file called `live_test.jsx` which sets up a few basic things that returns a wrapped `CTPlayer`.
+
+<!-- add the hls player, action top row, transcript side bar, bottom row -->
+
+<!-- add more information about some important components -->
+
 
 
 
