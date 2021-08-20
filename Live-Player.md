@@ -1,12 +1,14 @@
-With the initial goal of creating a live accessible player for the University of Illinois Board of Trustees meetings, a student group (Ahmed, Harsh, Peter) created a `hls.js` based live player. The documentation here isn't the most extensive, but it can be a good starting point for continuing work here. If you do make new contributions on the project, make sure to update this page to keep things up to date.
+With the initial goal of creating a live accessible player for the University of Illinois Board of Trustees meetings, a student group (Ahmed, Harsh, Peter Summer 21) created a `hls.js` based live player. The documentation here isn't the most extensive, but it can be a good starting point for continuing work here. If you do make new contributions on the project, make sure to update this page to keep things up to date.
 
-## `m3u8` file format
+## Video Source
+
+### `m3u8` file format
 
 The player takes in `m3u8` links which are plain text file formats containing information about text tracks, video chunks and all sorts of data about the video. Most of the details will be handled by `hls.js` library with a few hooks, but it's good having a basic idea of how the format works.
 
 [Introduction to HTTP Live Streaming: HLS on Android and More](https://www.toptal.com/apple/introduction-to-http-live-streaming-hls) - This article is a good starting point on the hls file format.
 
-## hls.js 
+### hls.js 
 
 One of the main libraries to understand is [hls.js](https://github.com/video-dev/hls.js/). It's a really good library and extensively used by lots of sites today for HLS content. It basically takes in the video source and then adds on stuff to an existing `<video>` HTML video element. Since CT also took a similar approach of using an enhanced `<video>` element, this approach fit things quite well. The GitHub has links to documentation and example code that's quite useful for understanding how the library works. 
 
@@ -14,13 +16,21 @@ One of the main libraries to understand is [hls.js](https://github.com/video-dev
 
 [Basic hls.js demo](https://hls-js.netlify.app/demo/basic-usage.html) - a simpler starting point to understand how the library is used.
 
-If you're working on the project, I think it's very _worthwhile_ to understand how this works and coding a simple example on your own.
+If you're working on the project, I think it's very _worthwhile_ to understand how this library works and coding a simple example on your own.
 
-### Testing with VLC
+#### Testing with VLC
 
 The [VLC Media Player](https://www.videolan.org/) does an okay job at m3u8 streams, and I'd test with hls.js demo page first, but this can be useful for poking around and trying to find useful data as well. 
 
-## Good Example `m3u8` links
+### WebVTT Captions
+
+For the live meetings, we'll get captions in the WebVTT format which is a more extended format than the SRT format. Most of the heavy lifting related to this will be handled by `hls.js` adding them automatically to `video.textTracks` which you can add event listeners too. That being said, it's helpful to understand the captioning format, especially if you're working with the download generators or any parsing level work.
+
+It's a fairly straightforward format, and can even be written using a Notepad level text editor. [WebVTT Captions: How to Create a Web Video Text Track File](WebVTT Captions: How to Create a Web Video Text Track File) is a good starting point on understanding the rules and how to generate our own. 
+
+[Live WebVTT Validator](https://quuz.org/webvtt/) and it's [library](https://github.com/w3c/webvtt.js) are very useful to make sure the VTT you're dealing with is valid.
+
+### Good Example `m3u8` links
 
 It's surprisingly hard to find good testing links online, especially live ones that are on 24/7 that include captions. We've had the most success with American news channels:
 
