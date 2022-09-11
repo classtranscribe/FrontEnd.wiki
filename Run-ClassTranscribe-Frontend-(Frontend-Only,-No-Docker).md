@@ -11,7 +11,7 @@ If you only want to work on the Frontend and have a low powered laptop (or don't
 Please go through each of the following steps to set up the front-end locally.
 
 1. Install [Node JS](https://nodejs.org/en/). 
-FOR MACOS: 
+- FOR MACOS: 
 Install Node 12.18.3 (https://nodejs.org/fr/blog/release/v12.18.3/)
 2. Install [yarn](https://classic.yarnpkg.com/en/docs/install/).
 
