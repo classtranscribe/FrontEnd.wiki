@@ -32,4 +32,5 @@ The front-end of ClassTranscribe is built using [React](https://reactjs.org/) + 
 - [uuid](https://www.npmjs.com/package/uuid) - A Cryptographically-strong random ID Generator
 - [react-ace](https://github.com/securingsincity/react-ace) - [Ace](https://ace.c9.io/) is an embeddable code editor written in JavaScript.
 - [react-device-detect](https://www.npmjs.com/package/react-device-detect) - Detect device, and render view according to the detected device type.
+- [dva](https://github.com/dvajs/dva) - Lightweight react router and dispatcher see the [intro](https://github.com/dvajs/dva/blob/master/docs/GettingStarted.md).
 
