@@ -8,16 +8,17 @@ If you only want to work on the Frontend and have a low powered laptop (or don't
 - [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) - GitLens supercharges the Git capabilities built into Visual Studio Code.
 
 ## Installation
-*TODO: WE use node version 14 - so node version manager (nvm) is super useful.*
 
 Please go through each of the following steps to set up the front-end locally.
 
 1. Install Node Version manager
 Here's some [instructions](https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/) installation on Windows,Linux and OSX].
 
-2. Then download and select node version 14,
+2. Use nvm to select node version 14
+
 ```sh
-nvm install 14 && nvm use 14
+nvm install 14
+nvm use 14
 node -v
 ```
 
