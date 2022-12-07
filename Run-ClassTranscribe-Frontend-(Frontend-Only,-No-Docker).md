@@ -12,24 +12,25 @@ If you only want to work on the Frontend and have a low powered laptop (or don't
 
 Please go through each of the following steps to set up the front-end locally.
 
-1. Install [Node JS](https://nodejs.org/en/). 
-- FOR MACOS: 
-Install Node 12.18.3 (https://nodejs.org/fr/blog/release/v12.18.3/)
-2. Install [yarn](https://classic.yarnpkg.com/en/docs/install/).
+1. Install Node Version manager
+Here's some [instructions](https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/) installation on Windows,Linux and OSX].
 
-3. Clone `FrontEnd` to your machine, and enter the repo
+2. Then download and select node version 14,
+```sh
+nvm install 14 && nvm use 14
+node -v
 ```
+
+3. Install [yarn](https://classic.yarnpkg.com/en/docs/install/).
+
+4. Clone `FrontEnd` to your machine, and enter the repo
+```sh
 $ git clone https://github.com/classtranscribe/FrontEnd.git && cd FrontEnd
 ```
-4. Use yarn to install Node.js dependencies.
-```
+5. Use yarn to install Node.js dependencies.
+```sh
 $ yarn install
 ```
-5. In the `public/`, create a `config.js` file 
-(**This file should be obtained from an admin**). You can get an example one from here
-https://classtranscribe.illinois.edu/config.js
-<br/>[Update] config.js from dev server is automatically downloaded when `yarn install` is run
-
 6. Change the backend address (Optional). Type `yarn backend -h` for help.
 ```
 $ yarn backend --dev
