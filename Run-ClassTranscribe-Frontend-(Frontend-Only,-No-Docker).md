@@ -37,9 +37,11 @@ $ yarn install
 $ yarn backend --dev
 ```
 7. Run the app at [localhost:3000](http://localhost:3000)
+This will take a while (a minute or so) initially but is much faster when you make a change
 ```
 $ yarn start
 ```
 ## Next steps
+Now as you edit the frontend code it will automatically rebuild and reload the app in your browser. In the development server you can use the test user to login.
 
 For more details about the existing frontend structure and components, see [Front-End Structure](https://github.com/classtranscribe/FrontEnd/wiki/Front-End-Structure)
