@@ -41,7 +41,7 @@ This will take a while (a minute or so) initially but is much faster when you ma
 ```
 $ yarn start
 
-$ if you are getting the error "There might be a problem with the project dependency tree" follow these steps https://stackoverflow.com/questions/56528222/npm-start-returns-error-there-might-be-a-problem-with-the-project-dependency#:~:text=get%20this%20issue%3A-,There%20might%20be%20a%20problem%20with%20the%20project%20dependency%20tree,you%20need%20to%20fix%20locally.&text=Manually%20installing%20incompatible%20versions%20is,add%20SKIP_PREFLIGHT_CHECK%3Dtrue%20to%20an%20.
+- if you are getting the error "There might be a problem with the project dependency tree" follow these steps https://stackoverflow.com/questions/56528222/npm-start-returns-error-there-might-be-a-problem-with-the-project-dependency#:~:text=get%20this%20issue%3A-,There%20might%20be%20a%20problem%20with%20the%20project%20dependency%20tree,you%20need%20to%20fix%20locally.&text=Manually%20installing%20incompatible%20versions%20is,add%20SKIP_PREFLIGHT_CHECK%3Dtrue%20to%20an%20.
 
 ```
 ## Next steps
