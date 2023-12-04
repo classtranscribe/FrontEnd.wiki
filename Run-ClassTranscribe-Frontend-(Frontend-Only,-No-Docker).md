@@ -14,11 +14,11 @@ Please go through each of the following steps to set up the front-end locally.
 1. Install Node Version manager
 Here's some [instructions](https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/) installation on Windows,Linux and OSX].
 
-2. Use nvm to select node version 14 (16 may also work)
+2. Use nvm to select node version 16 (other versions e.g. 14 may also work)
 
 ```sh
-nvm install 14
-nvm use 14
+nvm install 16
+nvm use 16
 node -v
 ```
 
