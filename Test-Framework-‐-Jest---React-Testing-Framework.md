@@ -1,4 +1,4 @@
-The project follows the industry standards with [Jest](https://jestjs.io/) for component testing which is paired with [React Testing Library](https://github.com/testing-library/react-testing-library) for nice UI selectors that work with React. 
+The project follows the industry standards with [Jest](https://jestjs.io/) for component testing which is paired with [React Testing Library](https://github.com/testing-library/react-testing-library) for nice UI selectors that work with React. The tests are run on the CI before merge, and it's a good idea to have new tests for any new functionality we add. 
 
 `NewEPubModal.test.js` is a good example to look at if you're starting with test cases. It has an example of mocking, varying props, selectors and checking for UI components. Originally introduced in PR [#802](https://github.com/classtranscribe/FrontEnd/pull/802).
 
