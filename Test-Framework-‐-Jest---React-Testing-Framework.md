@@ -6,7 +6,7 @@ The project follows the industry standards with [Jest](https://jestjs.io/) for c
 * `InstructorList.test.js` covers user-event based interactions based on keyboard typing and mouse clicks that refresh the screen
 
 
-Helpful Links## 
+## Helpful Links
 
 * https://jestjs.io/docs/using-matchers - jest basics
 * https://blog.logrocket.com/testing-react-apps-jest-react-testing-library/ - intro tutorial on jest + react
