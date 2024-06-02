@@ -7,6 +7,7 @@ Here are a few helpful links for learn more:
 * https://jestjs.io/docs/using-matchers - jest basics
 * https://blog.logrocket.com/testing-react-apps-jest-react-testing-library/ - intro tutorial on jest + react
 * https://stackoverflow.com/a/62765143 - where to keep test files
+* https://testing-library.com/docs/queries/about/ - different types of queries within react testing library 
 * https://kentcdodds.com/blog/common-mistakes-with-react-testing-library#using-get-variants-as-assertions - tips from the library creator
 * https://testing-library.com/docs/dom-testing-library/api-accessibility - tests for accessibility features
 * https://robertmarshall.dev/blog/react-component-props-passed-to-child-jest-unit-test/ - how to mock child components (only if needed, but sometimes it can get quite complicated to test child components)
