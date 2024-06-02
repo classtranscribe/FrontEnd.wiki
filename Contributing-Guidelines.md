@@ -33,3 +33,10 @@ yarn lint:fix:quiet        // This option allows you to disable reporting on war
 - Use `yarn lint` or `yarn lint:fix` to check your styles.
 - Use **sass/scss** file for styling your components. [It's smaller and faster.](https://stackoverflow.com/a/12511119/10742467)
 - Follow the [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/) to label/mark your tags, making your web components more accessible.
+
+## Branches 
+
+`staging` is our development branch. All commits should go there. This is automatically deployed (via docker images sent to dockerhub) to ct-dev (about once an hour).
+
+`main` is "real" production - seen by students and classes. New images built from main branch are also sent to dockerhub. These are picked up classtranscribe.illinois.edu every hour.
+
