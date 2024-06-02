@@ -10,3 +10,4 @@ Here are a few helpful links for learn more:
 * https://kentcdodds.com/blog/common-mistakes-with-react-testing-library#using-get-variants-as-assertions - tips from the library creator
 * https://testing-library.com/docs/dom-testing-library/api-accessibility - tests for accessibility features
 * https://robertmarshall.dev/blog/react-component-props-passed-to-child-jest-unit-test/ - how to mock child components (only if needed, but sometimes it can get quite complicated to test child components)
+* https://jestjs.io/docs/asynchronous - async tests
