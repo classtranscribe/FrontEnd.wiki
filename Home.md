@@ -9,6 +9,7 @@ The front-end of ClassTranscribe is built using [React](https://reactjs.org/) + 
 - [Run Full-Stack ClassTranscribe](https://github.com/classtranscribe/Deployment/blob/master/README.md) (With Docker)
 - [Front-End File Structure](https://github.com/classtranscribe/FrontEnd/wiki/Front-End-Structure)
 - [Contributing to ClassTranscribe](https://github.com/classtranscribe/FrontEnd/wiki/Contributing-Guidelines)
+- [Testing](https://github.com/classtranscribe/FrontEnd/wiki/Test-Framework-%E2%80%90-Jest---React-Testing-Framework)
 
 ## Useful Links
 ### Accessibility
