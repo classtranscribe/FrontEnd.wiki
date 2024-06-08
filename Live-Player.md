@@ -34,7 +34,7 @@ The [VLC Media Player](https://www.videolan.org/) does an okay job at m3u8 strea
 
 For the live meetings, we'll get captions in the WebVTT format which is a more extended format than the SRT format. Most of the heavy lifting related to this will be handled by `hls.js` adding them automatically to `video.textTracks` which you can add event listeners too. That being said, it's helpful to understand the captioning format, especially if you're working with the download generators or any parsing level work.
 
-It's a fairly straightforward format, and can even be written using a Notepad level text editor. [WebVTT Captions: How to Create a Web Video Text Track File](WebVTT Captions: How to Create a Web Video Text Track File) is a good starting point on understanding the rules and how to generate our own. 
+It's a fairly straightforward format, and can even be written using a Notepad level text editor. [WebVTT Captions: How to Create a Web Video Text Track File](https://www.3playmedia.com/blog/how-to-create-a-webvtt-file/) is a good starting point on understanding the rules and how to generate our own. 
 
 [Live WebVTT Validator](https://quuz.org/webvtt/) and it's [library](https://github.com/w3c/webvtt.js) are very useful to make sure the VTT you're dealing with is valid.
 
