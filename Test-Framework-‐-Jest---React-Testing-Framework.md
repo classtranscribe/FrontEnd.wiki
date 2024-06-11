@@ -17,3 +17,4 @@ The project follows the industry standards with [Jest](https://jestjs.io/) for c
 * https://robertmarshall.dev/blog/react-component-props-passed-to-child-jest-unit-test/ - how to mock child components (only if needed, but sometimes it can get quite complicated to test child components)
 * https://testing-library.com/docs/user-event/intro - simulating realistic user interactions 
 * https://jestjs.io/docs/asynchronous - async tests
+* https://kentcdodds.com/blog/testing-implementation-details - Testing overall behavior and content over testing integration details (helped a lot by React Testing Library)
