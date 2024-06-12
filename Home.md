@@ -34,4 +34,5 @@ The front-end of ClassTranscribe is built using [React](https://reactjs.org/) + 
 - [react-ace](https://github.com/securingsincity/react-ace) - [Ace](https://ace.c9.io/) is an embeddable code editor written in JavaScript.
 - [react-device-detect](https://www.npmjs.com/package/react-device-detect) - Detect device, and render view according to the detected device type.
 - [dva](https://github.com/dvajs/dva) - Lightweight react router and dispatcher see the [intro](https://github.com/dvajs/dva/blob/master/docs/GettingStarted.md).
+- [React Developer Tools](https://react.dev/learn/react-developer-tools) - Super useful browser extension for debugging the frontend and finiding out what components correspond to the frontend code 
 
