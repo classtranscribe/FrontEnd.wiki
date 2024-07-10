@@ -22,9 +22,9 @@ $ git clone https://github.com/classtranscribe/FrontEnd.git && cd FrontEnd
 3. The project has a `.nvmrc` file which contains the node version. Make sure you're in the `FrontEnd/` folder and then run:
 
 ```sh
-nvm install
-nvm use
-node -v
+$ nvm install
+$ nvm use
+$ node -v
 ```
 
   If you have lots of different node projects you can look into [automatically](https://stackoverflow.com/questions/57110542/how-to-write-a-nvmrc-file-which-automatically-change-node-version) switching to the `.nvmrc` version as you enter the directory.
