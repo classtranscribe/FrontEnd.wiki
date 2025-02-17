@@ -18,3 +18,4 @@ The project follows the industry standards with [Jest](https://jestjs.io/) for c
 * https://testing-library.com/docs/user-event/intro - simulating realistic user interactions 
 * https://jestjs.io/docs/asynchronous - async tests
 * https://kentcdodds.com/blog/testing-implementation-details - Testing overall behavior and content over testing integration details (helped a lot by React Testing Library)
+* https://redux.js.org/usage/writing-tests - redux docs on testing
