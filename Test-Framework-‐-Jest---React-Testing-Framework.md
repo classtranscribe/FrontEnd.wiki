@@ -20,7 +20,7 @@ The project follows the industry standards with [Jest](https://jestjs.io/) for c
 * https://testing-library.com/docs/queries/about/ - different types of queries within react testing library
 * https://redux.js.org/usage/writing-tests - redux docs on testing
 * https://testing-library.com/docs/dom-testing-library/api-accessibility - tests for accessibility features
-* https://testing-library.com/docs/user-event/intro - simulating realistic user interactions 
+* https://testing-library.com/docs/user-event/intro - simulating realistic user interactions instead of just firing DOM interactions
 * https://jestjs.io/docs/asynchronous - async tests
 
 ### Best Practices
