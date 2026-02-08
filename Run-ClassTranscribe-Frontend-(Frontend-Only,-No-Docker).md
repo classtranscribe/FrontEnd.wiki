@@ -29,7 +29,7 @@ $ node -v
 
   If you have lots of different node projects you can look into [automatically](https://stackoverflow.com/questions/57110542/how-to-write-a-nvmrc-file-which-automatically-change-node-version) switching to the `.nvmrc` version as you enter the directory.
 
-4. Install [yarn](https://classic.yarnpkg.com/en/docs/install/).
+4. Install [classic (v1) yarn](https://classic.yarnpkg.com/en/docs/install/).
 
 5. Use yarn to install Node.js dependencies.
 ```sh
